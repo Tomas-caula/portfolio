@@ -273,4 +273,4 @@
     font-size: 1rem;
     padding: 0.875rem 1.5rem;
   }
-}
+}@media (max-width: 480px) { .form { width: 100%; min-width: 0; margin: 0; padding: 1.5rem 1rem; } .input, .textarea { width: 100%; min-width: 0; } .formTitle { overflow-wrap: anywhere; } }

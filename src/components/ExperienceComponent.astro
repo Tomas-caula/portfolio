@@ -188,4 +188,5 @@ const { fechas, role, description, skills, url } = Astro.props;
             font-size: 1.2rem;
         }
     }
-</style>
+@media (max-width: 767px) { .experience { padding: 1.25rem 0; gap: .5rem; border-bottom: 1px solid rgba(255,255,255,.1); } .fechas { margin: 0; } .experience-content { min-width: 0; gap: .5rem; } .role { font-size: 1.3rem; line-height: 1.25; margin: .25rem 0 .5rem; overflow-wrap: anywhere; } .description { margin: 0; } .skills-list { margin: .5rem 0; } .open-url { align-self: flex-start; min-width: 44px; min-height: 44px; margin: 0 0 0 -.6rem; } }</style>
+

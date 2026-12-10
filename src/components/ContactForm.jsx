@@ -99,7 +99,7 @@ const Contact = () => {
         <div className={styles.inputGroup}>
           <input
             type='text'
-            placeholder='Your Name'
+            placeholder='Tu nombre' aria-label='Tu nombre'
             value={name}
             onChange={(e) => {
               setName(e.target.value);
@@ -115,7 +115,7 @@ const Contact = () => {
         <div className={styles.inputGroup}>
           <input
             type='email'
-            placeholder='Your Email'
+            placeholder='Tu email' aria-label='Tu email'
             value={email}
             onChange={(e) => {
               setEmail(e.target.value);
@@ -130,7 +130,7 @@ const Contact = () => {
 
         <div className={styles.inputGroup}>
           <textarea
-            placeholder='Your Message'
+            placeholder='Tu mensaje' aria-label='Tu mensaje'
             value={message}
             onChange={(e) => {
               setMessage(e.target.value);
@@ -146,7 +146,7 @@ const Contact = () => {
 
         <input
           type='submit'
-          value={isLoading ? 'Enviando...' : 'Send Email'}
+          value={isLoading ? 'Enviando...' : 'Enviar mensaje'}
           className={`${styles.button} ${styles.largeButton} ${isLoading ? styles.buttonDisabled : ''}`}
           disabled={isLoading}
         />
